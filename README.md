@@ -1,2 +1,33 @@
 # Ecommerce_Sales_Analysis-Excel
 Interactive Microsoft Excel Sales Analysis Dashboard analyzing customer demographics, e-commerce app share, regional state performance, product categories, order status, and multi-year sales trends (2000–2022).
+
+Tools Used:
+*Microsoft Excel 
+*PivotTables 
+*PivotCharts 
+*Slicers 
+*Data Analysis
+
+Analysis Covered
+*Male vs. Female Distribution 
+*Apps Used 
+*Order by States 
+*Category-wise Orders 
+*Order Status
+*Age & Gender
+*Order by Year
+*Order by Months
+
+Key Insights
+*Demographics: Female shoppers drive 65% of orders vs. 35% male, leading across all age groups (up to 15% in the top bracket).
+*Ecommerce-Applications: Meesho leads (23%), followed by Myntra (20%), Others (20%), Amazon (19%), and Flipkart (18%).
+*States: Maharashtra and Madhya Pradesh lead (11% each), ahead of UP, Tamil Nadu, Rajasthan, and Kerala (10% each).
+*Categories: Toys (32%), Clothing (27%), and Shoes (22%) make up 81% of orders; Sports Equipment (10%) and Electronics (9%) trail.
+*Order Status: 60% Delivered, 24% Pending, and 16% Cancelled.
+*Trends: Yearly orders peaked in 2011 (~6.4%) and 2018 (~6.0%), stabilizing around 4.2%–4.3% (2019–2022). Monthly orders peak in May (14%), March (11%), and December (10%), and dip in July (6%).
+
+What I Learned
+*Cleaned raw data
+*Built dynamic PivotTables and PivotCharts
+*Designed structured layouts
+*Turned trends into clear business insights.
